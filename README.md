@@ -6,7 +6,7 @@ A small retail banking app built for an Android coding assessment. It is **not**
 
 | Task | Implementation |
 |---|---|
-| Splash | Android 12 SplashScreen API (`core-splashscreen`), bank logo on a blue background, shown for ~1.2s on a fresh start |
+| Splash | Android 12 SplashScreen API (`core-splashscreen`), bank logo on a blue background, shown for ~1.5s on a fresh start |
 | Login | Username and password fields, required-field validation, mock authentication, Show/Hide password |
 | Home | Welcome message, name / username / email from `GET /users` (first user), three mock accounts, loading spinner, error message with retry, pull to refresh |
 | Bottom navigation | Home, Payments (placeholder), Cards (placeholder), Profile. Selected tab is highlighted |
