@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Nova Bank</string>
+    <string name="logo_description">Nova Bank logo</string>
+
+    <!-- Login -->
+    <string name="login_title">Welcome to Nova Bank</string>
+    <string name="login_username">Username</string>
+    <string name="login_password">Password</string>
+    <string name="login_button">Log in</string>
+    <string name="login_demo_hint">Demo login: testuser / Password123</string>
+    <string name="password_show">Show</string>
+    <string name="password_hide">Hide</string>
+    <string name="error_username_required">Username is required</string>
+    <string name="error_password_required">Password is required</string>
+    <string name="error_invalid_credentials">Invalid username or password</string>
+
+    <!-- Tabs -->
+    <string name="tab_home">Home</string>
+    <string name="tab_payments">Payments</string>
+    <string name="tab_cards">Cards</string>
+    <string name="tab_profile">Profile</string>
+
+    <!-- Home -->
+    <string name="home_welcome">Welcome, %1$s</string>
+    <string name="home_accounts_title">Your accounts</string>
+    <string name="account_available_balance">Available balance</string>
+    <string name="account_description">%1$s, ending %2$s, available balance %3$s</string>
+    <string name="account_type_current">Current Account</string>
+    <string name="account_type_savings">Savings Account</string>
+    <string name="account_type_credit_card">Credit Card</string>
+
+    <!-- Customer details / profile -->
+    <string name="customer_name">Name</string>
+    <string name="customer_username">Username</string>
+    <string name="customer_email">Email</string>
+    <string name="logout">Log out</string>
+
+    <!-- Placeholders -->
+    <string name="payments_placeholder">Payments will be available soon.</string>
+    <string name="cards_placeholder">Cards will be available soon.</string>
+
+    <!-- Loading and errors -->
+    <string name="loading">Loading your details</string>
+    <string name="retry">Try again</string>
+    <string name="error_no_connection">We could not connect. Please check your internet connection and try again.</string>
+    <string name="error_server">The server had a problem (code %1$d). Please try again.</string>
+    <string name="error_empty">We could not find your customer details.</string>
+    <string name="error_unknown">Something went wrong. Please try again.</string>
+</resources>

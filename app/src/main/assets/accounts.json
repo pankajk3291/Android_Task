@@ -1,0 +1,22 @@
+{
+  "accounts": [
+    {
+      "id": "acc_001",
+      "type": "CURRENT",
+      "last4": "1234",
+      "balance": 5250.00
+    },
+    {
+      "id": "acc_002",
+      "type": "SAVINGS",
+      "last4": "5678",
+      "balance": 12750.00
+    },
+    {
+      "id": "acc_003",
+      "type": "CREDIT_CARD",
+      "last4": "9012",
+      "balance": 1200.00
+    }
+  ]
+}
